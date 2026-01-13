@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Output files
+Output/*.csv
+Output/*.txt
+Output/*.xlsx
+
+# Excel temporary files
+~$*.xlsx
+~$*.xls
+
+# Input files (数据文件通常不应提交到版本控制)
+Input/*.xlsx
+Input/*.xls
+Input/*.csv
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# pytest
+.pytest_cache/
+.coverage
+htmlcov/
